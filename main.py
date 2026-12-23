@@ -31,10 +31,16 @@ def deliver_artwork(source: Path = SOURCE_PATH, path: Path = OUTPUT_PATH) -> Pat
     return path
 
 
+def matches_source(source: Path = SOURCE_PATH, path: Path = OUTPUT_PATH) -> bool:
+    """Return True when the delivered copy is identical to the source."""
+    return fingerprint(source.read_bytes()) == fingerprint(path.read_bytes())
+
+
 def main() -> None:
     written = deliver_artwork()
     data = written.read_bytes()
     print(f"wrote {written} ({len(data)} bytes, sha256 {fingerprint(data)[:16]}...)")
+    print(f"byte-identical to source: {matches_source()}")
 
 
 if __name__ == "__main__":
