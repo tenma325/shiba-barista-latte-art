@@ -34,6 +34,15 @@ rosetta. The apron sells the job; the face sells the pride.
 - No text appears anywhere in the picture. The scene has to
   explain itself, and it does.
 
+## The moment being caught
+
+The pour is shown in its last, most delicate seconds. The
+espresso base is already in the cup, the pitcher is close to
+the surface, and the first white shape is opening through the
+crema. A second earlier there would be nothing to see; a
+second later the pattern would be finished and the tension
+gone. The picture lives in that in-between second.
+
 ## Format
 
 The artwork is a square 1024 by 1024 PNG of 773,441 bytes,
